@@ -32,11 +32,11 @@ app.post('/', (req, res) => {
 
 
     const jsonData = JSON.stringify(data);
-    const url = 'https://us17.api.mailchimp.com/3.0/lists/422d535b3f';
+    const url = 'https://us17.api.mailchimp.com/3.0/lists/{add your ID here}';
 
     const options = {
         method: 'POST',
-        auth: 'dachley:21c9a525bfd993b367d88c0385fdf2df-us17'
+        auth: 'Add your API here'
     }
 
         const request = https.request(url, options, function(response) {
@@ -60,10 +60,3 @@ app.post('/failure', (req, res) => {
 app.listen(3000, () => {
     console.log('Server is running on port 3000');
 });
-
-
-
-//API key
-//21c9a525bfd993b367d88c0385fdf2df-us17
-//Audience ID
-//422d535b3f
